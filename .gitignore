@@ -1,0 +1,9 @@
+crashes/
+logs/
+appcache/
+*.log
+*.rar
+*.zip
+*.7z
+.DS_Store
+Thumbs.db

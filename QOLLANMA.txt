@@ -1,0 +1,38 @@
+======================================================================
+  CS 1.6 DEDICATED SERVER (RADMIN VPN - ONLINE 1000 FPS) - QO'LLANMA
+                      Server Egasi: azaboi
+======================================================================
+
+SIZNING RADMIN VPN IP: 26.255.220.126
+SERVER PORT: 27015
+
+1. O'YINGA KIRISH (O'zingiz uchun):
+----------------------------------------------------------------------
+1. START_SERVER.bat ni bosing (qora server oynasi ochiladi, yopmang!).
+2. KIRISH_OYINGA.bat ni bosing yoki CS 1.6 ni oching.
+3. Konsol (~) tugmasini bosib yozing:
+   setinfo _pw 2006
+   name azaboi
+   connect 26.255.220.126:27015
+
+2. DO'STLARINGIZ / OSHNANGIZ ULANISHI:
+----------------------------------------------------------------------
+1. Do'stingiz kompyuteriga Radmin VPN o'rnatadi.
+2. Radmin VPN da: Network -> Join network bosib sizning tarmoq
+   nomi va parolini yozadi.
+3. Ulangandan keyin, CS 1.6 o'yinini ochib konsolda yozadi:
+   connect 26.255.220.126:27015
+
+3. O'YINDAGI MAXSUS FUNKSIYALAR:
+----------------------------------------------------------------------
+- [5] tugmasi  : Holy Grenade (Muqaddas shifobaxsh granata - yerga
+                 otilsa +50 HP jon tiklaydi!)
+- [4] tugmasi  : 3 ta klassik granata (HE, 2x Flashbang, Smoke)
+- [3] tugmasi  : 6 xil maxsus pichoq (Butterfly, Huntsman, Bowie...)
+- /vip         : VIP Menyu (Qurollar, Skinlar, Tirilish)
+- /menu        : Admin Panel (azaboi uchun bot qo'shish va map almashtirish)
+- Botlar       : Joyida qotib turadi (otmaydi, yurmaydi - aim mashq uchun)
+- BunnyHop     : Probel (Space) bosib uchib yurasiz
+- Blue Damage  : O'q tekkanda crosshair oldida -XX HP chiqadi
+- Pul          : Har doim 16000$
+======================================================================

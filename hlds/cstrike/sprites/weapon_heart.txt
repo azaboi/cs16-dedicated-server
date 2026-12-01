@@ -1,0 +1,4 @@
+3
+weapon                  640 heart/heart 0       0       194     45
+weapon_s                640 heart/heart 0       45      194     45
+ammo                    640 640hud7      0       180     24      24
